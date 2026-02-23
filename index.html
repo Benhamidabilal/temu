@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TemuStyle - Shopping en ligne</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-shopping-bag"></i>
+                TemuStyle
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Rechercher des produits...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-icons">
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <div class="user-icon">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </nav>
+        <div class="categories-nav" id="categoriesNav"></div>
+    </header>
+
+    <main>
+        <!-- Bannière promotionnelle -->
+        <section class="promo-banner">
+            <div class="banner-content">
+                <h1>SUPER PROMO</h1>
+                <p>Jusqu'à -70% sur une sélection d'articles</p>
+                <button class="shop-now-btn">Shop Now</button>
+            </div>
+        </section>
+
+        <!-- Catégories principales -->
+        <section class="featured-categories">
+            <h2>Catégories populaires</h2>
+            <div class="categories-grid" id="categoriesGrid"></div>
+        </section>
+
+        <!-- Produits en vedette -->
+        <section class="featured-products">
+            <h2>Nos meilleures ventes</h2>
+            <div class="products-grid" id="productsContainer"></div>
+        </section>
+
+        <!-- Flash Sale -->
+        <section class="flash-sale">
+            <div class="sale-header">
+                <h2>🔥 Vente Flash</h2>
+                <div class="countdown" id="countdown">
+                    <span class="time-box">24</span>h
+                    <span class="time-box">60</span>m
+                    <span class="time-box">60</span>s
+                </div>
+            </div>
+            <div class="products-grid" id="flashSaleContainer"></div>
+        </section>
+    </main>
+
+    <!-- Panier Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Mon Panier</h3>
+            <button class="close-cart" id="closeCart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-amount" id="cartTotal">0.00 €</span>
+            </div>
+            <button class="checkout-btn">Procéder au paiement</button>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Toast Notification -->
+    <div class="toast-notification" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Produit ajouté au panier</span>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
